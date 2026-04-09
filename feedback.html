@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Submit Feedback</title>
+ <link rel="stylesheet"  href= "feedback.css"> 
+</head>
+
+<body>
+
+<h1>Submit Feedback</h1>
+
+<!-- Navigation -->
+<nav>
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="profile.html">Profile</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="grades.html">Grades</a></li>
+<li><a href="feedback.html">Feedback</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</nav>
+
+<hr>
+
+<form>
+    <div class="card">
+  
+<label for="name">Name:</label><br>
+<input type="text" placeholder="type your name" id="name" name="name"><br><br>
+
+
+<label for="email">Email:</label><br>
+<input type="email" placeholder="type your email" id="email" name="email"><br><br>
+
+
+<label for="type">Feedback Type:</label><br>
+<select id="type" name="type">
+<option>Course Feedback</option>
+<option>Website Feedback</option>
+<option>General Suggestion</option>
+</select>
+<br><br>
+  
+
+<div class="rate-section">
+<label>Rate our portal:</label><br>
+<input type="radio" name="rating"> Excellent
+<input type="radio" name="rating"> Good
+<input type="radio" name="rating"> Average
+<input type="radio" name="rating"> Poor
+<br><br>
+
+<label>What did you like?</label><br>
+<input type="checkbox"> Courses<br>
+<input type="checkbox"> Profile Page<br>
+<input type="checkbox"> Grades Page<br>
+<input type="checkbox"> Design
+<br><br>
+
+
+<label for="message">Your Feedback:</label><br>
+<textarea id="message" rows="5" cols="30"></textarea>
+<br><br>
+</div>
+
+<button type="submit">Submit</button>
+
+</form>
+</div>
+<footer>
+<p>© 2026 Student Portal | All Rights Reserved</p>
+</footer>
+
+
+</body>
+
+</html>
